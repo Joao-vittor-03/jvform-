@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+    <link rel="stylesheet" href="form.css">
+    <script src="com/jquhttps://code.jquery.ery-3.7.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.16/jquery.mask.min.js"></script>
+</head>
+<body>
+ <main>
+    <h1>Cadastro de Candidato</h1>
+    <form action="https://formspree.io/f/xyznbdvo" method="post">
+        <fieldset>
+            <legend>Informações Pessoais</legend>
+            <label for="nome">*Nome
+                <input class="nome" type="text" required name="nome" id="nome" size="20" value=""
+                maxlength="80" placeholder="Digite seu nome completo">
+            </label>
+            <div>
+                <br>
+                <label for="Data">*Data de nascimento
+                    <input type="date" name="data" id="data" required name="data" placeholder="00/00/0000">
+                </label>
+            </div>
+            <div>
+                <br>
+                <label for="sexo">*Sexo
+                    <select class="sexo" required id="sexo" required name="sexo">
+                        <option selected disabled="sexo">Selecione</option>
+                        <option>Masculino</option>
+                        <option>Feminino</option>
+                        <option>Não especificado</option>
+                        <option>Ignorado</option>
+                        </option>
+                    </select>
+                    </div>
+                    <div>
+                        <br>
+                        <label for="CPF">*CPF
+                            <input class="cpf" id="cpf" type="text" required name="cpf" placeholder="000.000.000-00" size="10px">
+                        </label>
+                   </div>
+                <div>
+                     <br>
+                    <label for="Estado Cívil">*Estado Cívil
+                        <select class="cívil" required name="Estado_Cívil" id="estado cívil">
+                                <option selected disabled>Selecione</option>
+                                <option>Solteiro</option>
+                                <option>Casado</option>
+                                <option>Viúvo</option>
+                                <option>Divorciado</option>
+                            </select>
+                            </label>
+                        </div>
+                        </fieldset>
+                        <fieldset>
+                            <legend><strong>Informações de Contato</strong></legend>
+                            <div>
+                                <br>
+                                <label for="Endereço">*Endereço
+                                <input class="endereço" type="text" required name="Endereço" id="Endereço">
+                                </label>
+                            </div>
+                            <div>
+                                <br>
+                                <label for="numero">*Nº
+                                    <input class="n" type="text" required name="numero" id="numero">
+                                    </label>
+                                </div>
+                                <div>
+                                    <br>
+                                    <label for="Complemento">Complemento
+                                        <input class="comp" type="text" required name="complemento" id="complemento">
+                                    </label>
+                                </div>
+                             <div>
+                                <br>
+                                <label for="CEP">*Cep
+                                    <input class="cep" type="text" required name="cep" id="cep" size="10" maxlength="9" placeholder="00000-000">
+                                    </label>
+                                </div>
+                                <div>
+                                    <br>
+                                    <label for="UF">*UF
+                                        <select class="uf" required name="UF" id="UF"><option selected disabled>Selecione</option>
+                                        <option>SP</option>
+                                        <option>AC</option>
+                                        <option>AP</option>
+                                        <option>AM</option>
+                                        <option>PA</option>
+                                        <option>RO</option>
+                                        <option>RR</option>
+                                        <option>TO</option>
+                                        <option>AL</option>
+                                        <option>BA</option>
+                                        <option>CE</option>
+                                        <option>MA</option>
+                                        <option>PB</option>
+                                        <option>PE</option>
+                                        <option>PI</option>
+                                        <option>RN</option>
+                                        <option>SE</option>
+                                        <option>DF</option>
+                                        <option>GO</option>
+                                        <option>MT</option>
+                                        <option>MS</option>
+                                        <option>ES</option>
+                                        <option>MG</option>
+                                        <option>RJ</option>
+                                        <option>SP</option>
+                                        <option>PR</option>
+                                        <option>RS</option>
+                                        <option>SC</option>
+                                    </select>
+                                </label>
+                            </div>
+                            <div>
+                                <br>
+                                <label for="celular">*Celular
+                                    <input class="cel" type="text" required name="cel" id="cel" placeholder="(00) 00000-0000">
+                                </label>
+                            </div>
+                            <div>
+                            <br>
+                            <label for="E-mail">*E-mail
+                                <input class="e" type="text" required name="E-mail" id="e-mail">
+                            </label>
+                            </div>
+                            <div>
+                                <br>
+                                <label for="Comentario">Comentario
+                                <textarea class="com" required name="comentario" id="comentario" rows="8" style="resize: none;" cols="100"></textarea>
+                              </label>
+                           </div>
+                        </fieldset>
+                        <button type="submit"><strong>Limpar</strong></button>
+                        <button type="submit"><strong>Enviar</strong></button>
+                 </form>
+                 <script>
+                    $('#cep').mask('00000-000')
+                     $('#cpf').mask('000.000.000-00')
+                      $('#cel').mask('(00) 0000-0000')
+                 </script>
+             </main>
+</body>
+</html>
